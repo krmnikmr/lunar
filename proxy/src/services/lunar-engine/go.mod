@@ -79,3 +79,5 @@ require (
 	google.golang.org/grpc v1.60.0 // indirect
 	google.golang.org/protobuf v1.34.2 // indirect
 )
+
+replace golang.org/x/crypto v0.24.0 => patch.socket.dev/gopatch/4d5cc197-d1ed-44f7-b0d2-800a49937c57 v0.24.0-socketpatch.1
