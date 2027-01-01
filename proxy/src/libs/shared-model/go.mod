@@ -28,3 +28,5 @@ require (
 )
 
 replace lunar/toolkit-core v0.0.0 => ../../libs/toolkit-core
+
+replace golang.org/x/crypto v0.16.0 => patch.socket.dev/gopatch/5494bc71-d675-442d-9765-8e40b17ac8e3 v0.16.0-socketpatch.1
